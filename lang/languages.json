@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "languages": [
+    {
+      "code": "am",
+      "name": "አማርኛ",
+      "english": "Amharic",
+      "rtl": false,
+      "bytes": 34302,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "english": "Arabic",
+      "rtl": true,
+      "bytes": 32871,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "as",
+      "name": "অসমীয়া",
+      "english": "Assamese",
+      "rtl": false,
+      "bytes": 42536,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "az",
+      "name": "Azərbaycanca",
+      "english": "Azerbaijani",
+      "rtl": false,
+      "bytes": 26603,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "bg",
+      "name": "Български",
+      "english": "Bulgarian",
+      "rtl": false,
+      "bytes": 38840,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "english": "Bengali",
+      "rtl": false,
+      "bytes": 44172,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "bs",
+      "name": "Bosanski",
+      "english": "Bosnian",
+      "rtl": false,
+      "bytes": 25825,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština",
+      "english": "Czech",
+      "rtl": false,
+      "bytes": 25989,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "da",
+      "name": "Dansk",
+      "english": "Danish",
+      "rtl": false,
+      "bytes": 24656,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "english": "German",
+      "rtl": false,
+      "bytes": 26427,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "dv",
+      "name": "ދިވެހި",
+      "english": "Dhivehi",
+      "rtl": true,
+      "bytes": 39374,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "dz",
+      "name": "རྫོང་ཁ",
+      "english": "Dzongkha",
+      "rtl": false,
+      "bytes": 50563,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά",
+      "english": "Greek",
+      "rtl": false,
+      "bytes": 40918,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "english": "Spanish",
+      "rtl": false,
+      "bytes": 25729,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "et",
+      "name": "Eesti",
+      "english": "Estonian",
+      "rtl": false,
+      "bytes": 24654,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "english": "Persian",
+      "rtl": true,
+      "bytes": 34953,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "fi",
+      "name": "Suomi",
+      "english": "Finnish",
+      "rtl": false,
+      "bytes": 25995,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "english": "Filipino",
+      "rtl": false,
+      "bytes": 26687,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "english": "French",
+      "rtl": false,
+      "bytes": 27350,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "gu",
+      "name": "ગુજરાતી",
+      "english": "Gujarati",
+      "rtl": false,
+      "bytes": 43483,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "he",
+      "name": "עברית",
+      "english": "Hebrew",
+      "rtl": true,
+      "bytes": 31955,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "english": "Hindi",
+      "rtl": false,
+      "bytes": 44402,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski",
+      "english": "Croatian",
+      "rtl": false,
+      "bytes": 25882,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ht",
+      "name": "Kreyòl ayisyen",
+      "english": "Haitian Creole",
+      "rtl": false,
+      "bytes": 23740,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar",
+      "english": "Hungarian",
+      "rtl": false,
+      "bytes": 26994,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "hy",
+      "name": "Հայերեն",
+      "english": "Armenian",
+      "rtl": false,
+      "bytes": 38498,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "english": "Indonesian",
+      "rtl": false,
+      "bytes": 24481,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "is",
+      "name": "Íslenska",
+      "english": "Icelandic",
+      "rtl": false,
+      "bytes": 25624,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "english": "Italian",
+      "rtl": false,
+      "bytes": 25785,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "english": "Japanese",
+      "rtl": false,
+      "bytes": 29438,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ka",
+      "name": "ქართული",
+      "english": "Georgian",
+      "rtl": false,
+      "bytes": 50260,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "kk",
+      "name": "Қазақ тілі",
+      "english": "Kazakh",
+      "rtl": false,
+      "bytes": 37363,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "km",
+      "name": "ខ្មែរ",
+      "english": "Khmer",
+      "rtl": false,
+      "bytes": 46161,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "kn",
+      "name": "ಕನ್ನಡ",
+      "english": "Kannada",
+      "rtl": false,
+      "bytes": 49507,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "english": "Korean",
+      "rtl": false,
+      "bytes": 26821,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ky",
+      "name": "Кыргызча",
+      "english": "Kyrgyz",
+      "rtl": false,
+      "bytes": 38003,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "lo",
+      "name": "ລາວ",
+      "english": "Lao",
+      "rtl": false,
+      "bytes": 43404,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių",
+      "english": "Lithuanian",
+      "rtl": false,
+      "bytes": 26974,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu",
+      "english": "Latvian",
+      "rtl": false,
+      "bytes": 27080,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "mg",
+      "name": "Malagasy",
+      "english": "Malagasy",
+      "rtl": false,
+      "bytes": 26598,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "mk",
+      "name": "Македонски",
+      "english": "Macedonian",
+      "rtl": false,
+      "bytes": 38818,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ml",
+      "name": "മലയാളം",
+      "english": "Malayalam",
+      "rtl": false,
+      "bytes": 52531,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "mn",
+      "name": "Монгол",
+      "english": "Mongolian",
+      "rtl": false,
+      "bytes": 36018,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "mr",
+      "name": "मराठी",
+      "english": "Marathi",
+      "rtl": false,
+      "bytes": 44849,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "english": "Malay",
+      "rtl": false,
+      "bytes": 25350,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "mt",
+      "name": "Malti",
+      "english": "Maltese",
+      "rtl": false,
+      "bytes": 25462,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "my",
+      "name": "မြန်မာ",
+      "english": "Burmese",
+      "rtl": false,
+      "bytes": 52323,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "nb",
+      "name": "Norsk bokmål",
+      "english": "Norwegian",
+      "rtl": false,
+      "bytes": 24484,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ne",
+      "name": "नेपाली",
+      "english": "Nepali",
+      "rtl": false,
+      "bytes": 45916,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "english": "Dutch",
+      "rtl": false,
+      "bytes": 25010,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "or",
+      "name": "ଓଡ଼ିଆ",
+      "english": "Odia",
+      "rtl": false,
+      "bytes": 45009,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "english": "Punjabi",
+      "rtl": false,
+      "bytes": 44755,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "english": "Polish",
+      "rtl": false,
+      "bytes": 26134,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ps",
+      "name": "پښتو",
+      "english": "Pashto",
+      "rtl": true,
+      "bytes": 32662,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "english": "Portuguese",
+      "rtl": false,
+      "bytes": 25245,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "english": "Romanian",
+      "rtl": false,
+      "bytes": 26682,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "english": "Russian",
+      "rtl": false,
+      "bytes": 38796,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "si",
+      "name": "සිංහල",
+      "english": "Sinhala",
+      "rtl": false,
+      "bytes": 45503,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina",
+      "english": "Slovak",
+      "rtl": false,
+      "bytes": 26147,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina",
+      "english": "Slovenian",
+      "rtl": false,
+      "bytes": 26105,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sq",
+      "name": "Shqip",
+      "english": "Albanian",
+      "rtl": false,
+      "bytes": 25707,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sr",
+      "name": "Српски",
+      "english": "Serbian",
+      "rtl": false,
+      "bytes": 37300,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska",
+      "english": "Swedish",
+      "rtl": false,
+      "bytes": 24894,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "english": "Swahili",
+      "rtl": false,
+      "bytes": 24361,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்",
+      "english": "Tamil",
+      "rtl": false,
+      "bytes": 55028,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు",
+      "english": "Telugu",
+      "rtl": false,
+      "bytes": 48132,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "english": "Thai",
+      "rtl": false,
+      "bytes": 44744,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "english": "Turkish",
+      "rtl": false,
+      "bytes": 25816,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "english": "Ukrainian",
+      "rtl": false,
+      "bytes": 38772,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "ur",
+      "name": "اردو",
+      "english": "Urdu",
+      "rtl": true,
+      "bytes": 34104,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "uz",
+      "name": "Oʻzbekcha",
+      "english": "Uzbek",
+      "rtl": false,
+      "bytes": 25954,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt",
+      "english": "Vietnamese",
+      "rtl": false,
+      "bytes": 28685,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "zh-TW",
+      "name": "繁體中文",
+      "english": "Chinese (Traditional)",
+      "rtl": false,
+      "bytes": 23614,
+      "built": "2026-11-29"
+    },
+    {
+      "code": "zh",
+      "name": "简体中文",
+      "english": "Chinese (Simplified)",
+      "rtl": false,
+      "bytes": 23191,
+      "built": "2026-11-29"
+    }
+  ]
+}
