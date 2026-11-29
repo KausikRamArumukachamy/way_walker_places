@@ -103,7 +103,7 @@ jobs:
           gh release create "$tag" --latest \
             --title "Places $(date +%Y-%m-%d)" \
             --notes "Offline place files for Waywaker. Data © OpenStreetMap contributors, available under the Open Database License (ODbL 1.0): https://www.openstreetmap.org/copyright" \
-            packs/manifest.json packs/*.db.gz
+            packs/manifest.json packs/*.db.gz lang/*.json
           # Keep only the 2 newest releases.
           gh release list --limit 100 --json tagName --jq '.[].tagName' \
             | grep '^places-' | tail -n +3 \
