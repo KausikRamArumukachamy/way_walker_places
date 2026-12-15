@@ -680,6 +680,17 @@ SPLIT: dict[str, dict[str, tuple[str, str]]] = {
         "GG": ("guernsey", "Guernsey"),
         "JE": ("jersey", "Jersey"),
     },
+    # Gibraltar, San Marino and Vatican City are inside Spain's and Italy's
+    # Geofabrik files; each gets its own small file.
+    "spain": {
+        "ES": ("spain", "Spain"),
+        "GI": ("gibraltar", "Gibraltar"),
+    },
+    "italy": {
+        "IT": ("italy", "Italy"),
+        "SM": ("san-marino", "San Marino"),
+        "VA": ("vatican-city", "Vatican City"),
+    },
     # Geofabrik's Indonesia also holds East Timor, which has its own file.
     "indonesia": {
         "ID": ("indonesia", "Indonesia"),
@@ -752,6 +763,35 @@ def country_of(items: list[Item], coast_km: float = 25) -> list[str | None]:
     return out
 
 
+# Splits of a country's own Geofabrik file: region -> that country. Natural
+# Earth's borders can be ~2 km off (Gorizia, Irun, Melilla), so the country
+# keeps places within MAIN_KEEP_KM of its border that would otherwise go
+# to a neighbour. The small countries cut out of it keep exact borders.
+SPLIT_MAIN = {"china": "CN", "spain": "ES", "italy": "IT", "indonesia": "ID"}
+MAIN_KEEP_KM = 3
+
+
+def _keep_near_border(items: list[Item], owner: list[str | None], main: str,
+                      split_codes: set[str]) -> None:
+    import shapely
+    from shapely.geometry import shape
+
+    feats = json.loads(BORDERS.read_text(encoding="utf-8"))["features"]
+    geom = next(shape(f["geometry"]) for f in feats
+                if f["properties"]["cc"] == main)
+    idx = [k for k, o in enumerate(owner) if o not in split_codes]
+    if not idx:
+        return
+    pts = shapely.points([items[k].lon for k in idx], [items[k].lat for k in idx])
+    km = shapely.distance(geom, pts) * 111
+    kept = 0
+    for k, d in zip(idx, km):
+        if d <= MAIN_KEEP_KM:
+            owner[k] = main
+            kept += 1
+    print(f"[split] {main}: kept {kept} places just over its border", flush=True)
+
+
 def pack_ids(region_id: str) -> list[str]:
     """The pack file(s) a Geofabrik region becomes."""
     if region_id in SPLIT:
@@ -770,6 +810,8 @@ def build_pack(pbf: Path, pack_id: str, cc: list[str], title: str,
         _write_pack(items, pack_id, cc, title, out_dir, osm_date, t0)
         return
     owner = country_of(items)
+    if pack_id in SPLIT_MAIN:
+        _keep_near_border(items, owner, SPLIT_MAIN[pack_id], set(SPLIT[pack_id]))
     for code, (pid, name) in SPLIT[pack_id].items():
         mine = [i for i, o in zip(items, owner) if o == code]
         _write_pack(mine, pid, [code], name, out_dir, osm_date, t0)

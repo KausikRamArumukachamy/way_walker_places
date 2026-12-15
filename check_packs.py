@@ -313,6 +313,9 @@ CHECKS: dict[str, list[tuple[str, set[int] | None, str]]] = {
     "northern-mariana-islands": [("spn", AIRPORT, ""), ("saipan", None, "")],
     "guernsey": [("gci", AIRPORT, ""), ("st peter port", None, "")],
     "jersey": [("jer", AIRPORT, ""), ("st helier", None, "")],
+    "gibraltar": [("gib", AIRPORT, ""), ("gibraltar", None, "")],
+    "san-marino": [("san marino", None, ""), ("serravalle", None, "")],
+    "vatican-city": [("vatican", None, "")],
 }
 
 
