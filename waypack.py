@@ -1022,6 +1022,31 @@ def _fetch(url: str, dst: Path) -> None:
         shutil.copyfileobj(r, f, 1 << 20)
 
 
+# Biggest Geofabrik downloads, largest first (roughly). Builds are split
+# into shards by position, so these are spread out: no shard gets two of
+# the first n, and the next n go the other way round (snake order).
+BIG_REGIONS = [
+    "us", "france", "germany", "russia", "canada", "italy", "japan", "poland",
+    "united-kingdom", "brazil", "china", "indonesia", "india", "netherlands",
+    "spain", "australia", "austria", "switzerland", "czech-republic",
+    "mexico", "ukraine", "turkey", "philippines", "belgium", "argentina",
+    "central-america", "south-africa", "sweden", "norway", "finland",
+    "congo-democratic-republic", "colombia",
+]
+
+
+def shard_regions(regions: list[dict], i: int, n: int) -> list[dict]:
+    """Regions shard i of n builds: the big ones dealt out in snake order
+    (0..n-1, then n-1..0), the rest one by one."""
+    rank = {rid: k for k, rid in enumerate(BIG_REGIONS)}
+    big = sorted((r for r in regions if r["id"] in rank),
+                 key=lambda r: rank[r["id"]])
+    rest = [r for r in regions if r["id"] not in rank]
+    mine = [r for k, r in enumerate(big)
+            if (k % n if (k // n) % 2 == 0 else n - 1 - k % n) == i]
+    return mine + rest[i::n]
+
+
 def build_countries(out_dir: Path, work: Path, only: set[str] | None,
                     shard: tuple[int, int] = (0, 1)) -> None:
     """Download and build country packs. With shard (i, n) only every n-th
@@ -1033,7 +1058,7 @@ def build_countries(out_dir: Path, work: Path, only: set[str] | None,
     if only:
         regions = [r for r in regions if r["id"] in only]
     i, n = shard
-    regions = regions[i::n]
+    regions = shard_regions(regions, i, n)
     for k, reg in enumerate(regions, 1):
         rid = reg["id"].replace("/", "-")
         print(f"[{k}/{len(regions)}] {rid}", flush=True)
