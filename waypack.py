@@ -766,7 +766,8 @@ def country_of(items: list[Item], coast_km: float = 25) -> list[str | None]:
 # Splits of a country's own Geofabrik file: region -> that country. Natural
 # Earth's borders can be ~2 km off (Gorizia, Irun, Melilla), so the country
 # keeps places within MAIN_KEEP_KM of its border that would otherwise go
-# to a neighbour. The small countries cut out of it keep exact borders.
+# to a neighbour; places in no country at all stay too. The small
+# countries cut out of it keep exact borders.
 SPLIT_MAIN = {"china": "CN", "spain": "ES", "italy": "IT", "indonesia": "ID"}
 MAIN_KEEP_KM = 3
 
@@ -786,7 +787,9 @@ def _keep_near_border(items: list[Item], owner: list[str | None], main: str,
     km = shapely.distance(geom, pts) * 111
     kept = 0
     for k, d in zip(idx, km):
-        if d <= MAIN_KEEP_KM:
+        # No country at all (small islands Natural Earth leaves out, like
+        # Indonesia's Masalembo): it came from this country's own file.
+        if owner[k] is None or d <= MAIN_KEEP_KM:
             owner[k] = main
             kept += 1
     print(f"[split] {main}: kept {kept} places just over its border", flush=True)
