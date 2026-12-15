@@ -642,6 +642,78 @@ SPLIT: dict[str, dict[str, tuple[str, str]]] = {
         "SN": ("senegal", "Senegal"),
         "GM": ("gambia", "Gambia"),
     },
+    # Geofabrik's China also holds Hong Kong and Macau.
+    "china": {
+        "CN": ("china", "China"),
+        "HK": ("hong-kong", "Hong Kong"),
+        "MO": ("macau", "Macau"),
+    },
+    # The small Caribbean countries only exist inside "Central America".
+    # Its bigger countries have their own Geofabrik files and are left out.
+    "central-america": {
+        "AG": ("antigua-and-barbuda", "Antigua and Barbuda"),
+        "AI": ("anguilla", "Anguilla"),
+        "AW": ("aruba", "Aruba"),
+        "BB": ("barbados", "Barbados"),
+        "BL": ("saint-barthelemy", "Saint Barthélemy"),
+        "CW": ("curacao", "Curaçao"),
+        "DM": ("dominica", "Dominica"),
+        "GD": ("grenada", "Grenada"),
+        "KN": ("saint-kitts-and-nevis", "Saint Kitts and Nevis"),
+        "KY": ("cayman-islands", "Cayman Islands"),
+        "LC": ("saint-lucia", "Saint Lucia"),
+        "MF": ("saint-martin", "Saint Martin"),
+        "MS": ("montserrat", "Montserrat"),
+        "SX": ("sint-maarten", "Sint Maarten"),
+        "TC": ("turks-and-caicos", "Turks and Caicos Islands"),
+        "TT": ("trinidad-and-tobago", "Trinidad and Tobago"),
+        "VC": ("saint-vincent-and-the-grenadines",
+               "Saint Vincent and the Grenadines"),
+        "VG": ("british-virgin-islands", "British Virgin Islands"),
+    },
+    "american-oceania": {
+        "AS": ("american-samoa", "American Samoa"),
+        "GU": ("guam", "Guam"),
+        "MP": ("northern-mariana-islands", "Northern Mariana Islands"),
+    },
+    "guernsey-jersey": {
+        "GG": ("guernsey", "Guernsey"),
+        "JE": ("jersey", "Jersey"),
+    },
+    # Geofabrik's Indonesia also holds East Timor, which has its own file.
+    "indonesia": {
+        "ID": ("indonesia", "Indonesia"),
+    },
+}
+
+# English titles where Geofabrik's name is French or out of date.
+TITLES: dict[str, str] = {
+    "comores": "Comoros",
+    "swaziland": "Eswatini",
+    "guyane": "French Guiana",
+    "polynesie-francaise": "French Polynesia",
+    "wallis-et-futuna": "Wallis and Futuna",
+    "reunion": "Réunion",
+    "east-timor": "Timor-Leste (East Timor)",
+    "us-us-virgin-islands": "US Virgin Islands",
+    "sao-tome-and-principe": "São Tomé and Príncipe",
+}
+
+# Geofabrik regions that are a country (or hold countries) but carry no
+# country code in Geofabrik's list.
+REGION_CODES: dict[str, list[str]] = {
+    "kosovo": ["XK"],
+    "comores": ["KM"],
+    "isle-of-man": ["IM"],
+    "bermuda": ["BM"],
+    "falklands": ["FK"],
+    "guadeloupe": ["GP"],
+    "martinique": ["MQ"],
+    "reunion": ["RE"],
+    "mayotte": ["YT"],
+    "central-america": [],  # codes come from SPLIT
+    "american-oceania": [],
+    "guernsey-jersey": [],
 }
 
 # Country borders for SPLIT (and their neighbours, so places of a country
@@ -802,6 +874,8 @@ def _codes(p: dict) -> list[str]:
     v = p.get("iso3166-1:alpha2") or []
     if isinstance(v, str):
         v = v.split(",")
+    if not v and p.get("id") in REGION_CODES:
+        v = REGION_CODES[p["id"]] or list(SPLIT.get(p["id"], {}))
     return [c.strip() for c in v if c.strip()]
 
 
@@ -811,7 +885,7 @@ def country_regions(index: dict) -> list[dict]:
     byid = {p["id"]: p for p in feats}
     out = []
     for p in feats:
-        if "iso3166-1:alpha2" not in p:
+        if "iso3166-1:alpha2" not in p and p["id"] not in REGION_CODES:
             continue
         # Skip if a parent region already covers the same country.
         par, covered = p.get("parent"), False
@@ -923,7 +997,7 @@ def build_countries(out_dir: Path, work: Path, only: set[str] | None,
         pbf = work / f"{rid}.osm.pbf"
         download(reg["urls"]["pbf"], pbf)
         try:
-            build_pack(pbf, rid, _codes(reg), reg["name"],
+            build_pack(pbf, rid, _codes(reg), TITLES.get(rid, reg["name"]),
                        out_dir)
         finally:
             pbf.unlink(missing_ok=True)  # never keep the big download
