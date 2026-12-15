@@ -190,7 +190,10 @@ def classify(tags) -> int | None:
     if g("highway") == "bus_stop" or (pt == "platform" and g("bus") == "yes"):
         return BUS_STOP
     if g("aeroway") == "aerodrome" and (g("iata") or g("icao")):
-        if g("military") or g("aerodrome:type") == "military":
+        kind = g("aerodrome:type")
+        # Shared civil/military airports (Djibouti) are tagged both ways.
+        if (g("military") or kind == "military") and kind not in (
+                "international", "public", "regional"):
             return None
         return AIRPORT
     if g("amenity") == "ferry_terminal":
