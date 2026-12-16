@@ -34,6 +34,14 @@
       "built": "2026-12-12"
     },
     {
+      "code": "be",
+      "name": "Беларуская",
+      "english": "Belarusian",
+      "rtl": false,
+      "bytes": 41879,
+      "built": "2026-12-16"
+    },
+    {
       "code": "bg",
       "name": "Български",
       "english": "Bulgarian",
@@ -56,6 +64,14 @@
       "rtl": false,
       "bytes": 26023,
       "built": "2026-12-12"
+    },
+    {
+      "code": "ca",
+      "name": "Català",
+      "english": "Catalan",
+      "rtl": false,
+      "bytes": 27768,
+      "built": "2026-12-16"
     },
     {
       "code": "cs",
@@ -160,6 +176,14 @@
       "rtl": false,
       "bytes": 43632,
       "built": "2026-12-12"
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "english": "Hausa",
+      "rtl": false,
+      "bytes": 26663,
+      "built": "2026-12-16"
     },
     {
       "code": "he",
@@ -458,6 +482,14 @@
       "built": "2026-12-12"
     },
     {
+      "code": "rw",
+      "name": "Ikinyarwanda",
+      "english": "Kinyarwanda",
+      "rtl": false,
+      "bytes": 28345,
+      "built": "2026-12-16"
+    },
+    {
       "code": "si",
       "name": "සිංහල",
       "english": "Sinhala",
@@ -480,6 +512,14 @@
       "rtl": false,
       "bytes": 26277,
       "built": "2026-12-12"
+    },
+    {
+      "code": "so",
+      "name": "Soomaali",
+      "english": "Somali",
+      "rtl": false,
+      "bytes": 28902,
+      "built": "2026-12-16"
     },
     {
       "code": "sq",
@@ -530,12 +570,36 @@
       "built": "2026-12-12"
     },
     {
+      "code": "tg",
+      "name": "Тоҷикӣ",
+      "english": "Tajik",
+      "rtl": false,
+      "bytes": 42037,
+      "built": "2026-12-16"
+    },
+    {
       "code": "th",
       "name": "ไทย",
       "english": "Thai",
       "rtl": false,
       "bytes": 45039,
       "built": "2026-12-12"
+    },
+    {
+      "code": "ti",
+      "name": "ትግርኛ",
+      "english": "Tigrinya",
+      "rtl": false,
+      "bytes": 37566,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "tk",
+      "name": "Türkmençe",
+      "english": "Turkmen",
+      "rtl": false,
+      "bytes": 28830,
+      "built": "2026-12-16"
     },
     {
       "code": "tr",
@@ -576,6 +640,14 @@
       "rtl": false,
       "bytes": 28916,
       "built": "2026-12-12"
+    },
+    {
+      "code": "yo",
+      "name": "Èdè Yorùbá",
+      "english": "Yoruba",
+      "rtl": false,
+      "bytes": 32528,
+      "built": "2026-12-16"
     },
     {
       "code": "zh-TW",
