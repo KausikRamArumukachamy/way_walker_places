@@ -26,6 +26,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "ay",
+      "name": "Aymar aru",
+      "english": "Aymara",
+      "rtl": false,
+      "bytes": 27490,
+      "built": "2026-12-16"
+    },
+    {
       "code": "az",
       "name": "Azərbaycanca",
       "english": "Azerbaijani",
@@ -47,6 +55,14 @@
       "english": "Bulgarian",
       "rtl": false,
       "bytes": 40970,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "bi",
+      "name": "Bislama",
+      "english": "Bislama",
+      "rtl": false,
+      "bytes": 26443,
       "built": "2026-12-16"
     },
     {
@@ -162,11 +178,43 @@
       "built": "2026-12-16"
     },
     {
+      "code": "fj",
+      "name": "Vosa Vakaviti",
+      "english": "Fijian",
+      "rtl": false,
+      "bytes": 29159,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "fo",
+      "name": "Føroyskt",
+      "english": "Faroese",
+      "rtl": false,
+      "bytes": 27598,
+      "built": "2026-12-16"
+    },
+    {
       "code": "fr",
       "name": "Français",
       "english": "French",
       "rtl": false,
       "bytes": 28841,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "ga",
+      "name": "Gaeilge",
+      "english": "Irish",
+      "rtl": false,
+      "bytes": 29397,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "gn",
+      "name": "Avañe'ẽ",
+      "english": "Guarani",
+      "rtl": false,
+      "bytes": 27154,
       "built": "2026-12-16"
     },
     {
@@ -314,6 +362,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "lb",
+      "name": "Lëtzebuergesch",
+      "english": "Luxembourgish",
+      "rtl": false,
+      "bytes": 28296,
+      "built": "2026-12-16"
+    },
+    {
       "code": "lo",
       "name": "ລາວ",
       "english": "Lao",
@@ -343,6 +399,14 @@
       "english": "Malagasy",
       "rtl": false,
       "bytes": 27976,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "mi",
+      "name": "Te Reo Māori",
+      "english": "Māori",
+      "rtl": false,
+      "bytes": 28970,
       "built": "2026-12-16"
     },
     {
@@ -426,6 +490,22 @@
       "built": "2026-12-16"
     },
     {
+      "code": "nn",
+      "name": "Norsk nynorsk",
+      "english": "Norwegian Nynorsk",
+      "rtl": false,
+      "bytes": 26026,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "ny",
+      "name": "Chichewa",
+      "english": "Nyanja (Chichewa)",
+      "rtl": false,
+      "bytes": 27781,
+      "built": "2026-12-16"
+    },
+    {
       "code": "or",
       "name": "ଓଡ଼ିଆ",
       "english": "Odia",
@@ -439,6 +519,14 @@
       "english": "Punjabi",
       "rtl": false,
       "bytes": 47064,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "pap",
+      "name": "Papiamentu",
+      "english": "Papiamento",
+      "rtl": false,
+      "bytes": 26483,
       "built": "2026-12-16"
     },
     {
@@ -463,6 +551,22 @@
       "english": "Portuguese",
       "rtl": false,
       "bytes": 26557,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "qu",
+      "name": "Runasimi",
+      "english": "Quechua",
+      "rtl": false,
+      "bytes": 28552,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "rn",
+      "name": "Ikirundi",
+      "english": "Kirundi",
+      "rtl": false,
+      "bytes": 28279,
       "built": "2026-12-16"
     },
     {
@@ -514,6 +618,22 @@
       "built": "2026-12-16"
     },
     {
+      "code": "sm",
+      "name": "Gagana Sāmoa",
+      "english": "Samoan",
+      "rtl": false,
+      "bytes": 28281,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "sn",
+      "name": "chiShona",
+      "english": "Shona",
+      "rtl": false,
+      "bytes": 27086,
+      "built": "2026-12-16"
+    },
+    {
       "code": "so",
       "name": "Soomaali",
       "english": "Somali",
@@ -535,6 +655,22 @@
       "english": "Serbian",
       "rtl": false,
       "bytes": 39308,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "ss",
+      "name": "siSwati",
+      "english": "Swati",
+      "rtl": false,
+      "bytes": 28085,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "st",
+      "name": "Sesotho",
+      "english": "Southern Sotho",
+      "rtl": false,
+      "bytes": 27741,
       "built": "2026-12-16"
     },
     {
@@ -570,6 +706,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "tet",
+      "name": "Tetun",
+      "english": "Tetum",
+      "rtl": false,
+      "bytes": 26531,
+      "built": "2026-12-16"
+    },
+    {
       "code": "tg",
       "name": "Тоҷикӣ",
       "english": "Tajik",
@@ -599,6 +743,30 @@
       "english": "Turkmen",
       "rtl": false,
       "bytes": 28830,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "tn",
+      "name": "Setswana",
+      "english": "Tswana",
+      "rtl": false,
+      "bytes": 28081,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "to",
+      "name": "Lea Faka-Tonga",
+      "english": "Tongan",
+      "rtl": false,
+      "bytes": 30453,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "tpi",
+      "name": "Tok Pisin",
+      "english": "Tok Pisin",
+      "rtl": false,
+      "bytes": 26362,
       "built": "2026-12-16"
     },
     {
@@ -639,6 +807,14 @@
       "english": "Vietnamese",
       "rtl": false,
       "bytes": 30261,
+      "built": "2026-12-16"
+    },
+    {
+      "code": "wo",
+      "name": "Wolof",
+      "english": "Wolof",
+      "rtl": false,
+      "bytes": 27005,
       "built": "2026-12-16"
     },
     {
