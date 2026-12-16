@@ -959,8 +959,104 @@ def _dated_urls(url: str, days: int = 7) -> list[str]:
             + ".osm.pbf" for d in range(1, days + 1)]
 
 
+UA = {"User-Agent": "waywaker-places-builder"}
+# Geofabrik serves each connection slowly at times (~0.6 MB/s seen in
+# December 2026: the USA's 12 GB then outlasts the build machine's time
+# limit) and sometimes ends a download early. So big files come in
+# pieces over a few connections; a piece that breaks resumes where it
+# stopped, and the whole file is checked against Geofabrik's .md5.
+DL_CONNECTIONS = 4
+DL_PIECE = 64 << 20
+
+
+def _resolve(url: str) -> tuple[str, int]:
+    """The dated file '-latest' points at (stays the same while we
+    download, so pieces can resume) and its size."""
+    req = urllib.request.Request(url, headers=UA, method="HEAD")
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.geturl(), int(r.headers["Content-Length"])
+
+
+def _get_piece(url: str, dst: Path, start: int, end: int,
+               done: list[int], k: int) -> None:
+    """Bytes start..end (inclusive) into dst at the same offset. done[k]
+    counts the bytes already there, so a retry carries on from them."""
+    for attempt in range(10):
+        pos = start + done[k]
+        if pos > end:
+            return
+        try:
+            req = urllib.request.Request(
+                url, headers={**UA, "Range": f"bytes={pos}-{end}"})
+            with urllib.request.urlopen(req, timeout=120) as r, \
+                    open(dst, "r+b") as f:
+                if r.status != 206:
+                    raise RuntimeError(f"no partial download (HTTP {r.status})")
+                f.seek(pos)
+                while pos <= end:
+                    chunk = r.read(min(1 << 20, end + 1 - pos))
+                    if not chunk:
+                        raise RuntimeError("connection ended early")
+                    f.write(chunk)
+                    pos += len(chunk)
+                    done[k] += len(chunk)
+            return
+        except Exception as e:  # noqa: BLE001
+            print(f"  piece at {start >> 20} MB: {e}, retrying", flush=True)
+            time.sleep(min(30 * (attempt + 1), 180))
+    raise RuntimeError(f"piece at {start >> 20} MB failed")
+
+
+def _md5_ok(url: str, dst: Path) -> bool:
+    import hashlib
+    try:
+        req = urllib.request.Request(url + ".md5", headers=UA)
+        with urllib.request.urlopen(req, timeout=120) as r:
+            want = r.read().decode().split()[0].lower()
+    except Exception as e:  # noqa: BLE001
+        print(f"  no checksum to compare ({e})", flush=True)
+        return True
+    h = hashlib.md5()
+    with open(dst, "rb") as f:
+        while chunk := f.read(8 << 20):
+            h.update(chunk)
+    return h.hexdigest() == want
+
+
+def _fetch(url: str, dst: Path) -> None:
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+
+    real, size = _resolve(url)
+    pieces = [(s, min(s + DL_PIECE, size) - 1) for s in range(0, size, DL_PIECE)]
+    done = [0] * len(pieces)
+    with open(dst, "wb") as f:
+        f.truncate(size)
+    t0, stop = time.time(), threading.Event()
+
+    def report() -> None:
+        while not stop.wait(300):
+            got = sum(done)
+            print(f"  {got >> 20} of {size >> 20} MB, "
+                  f"{got / (time.time() - t0) / 1e6:.1f} MB/s", flush=True)
+
+    threading.Thread(target=report, daemon=True).start()
+    try:
+        n = DL_CONNECTIONS if size > 4 * DL_PIECE else 1
+        with ThreadPoolExecutor(n) as pool:
+            for fut in [pool.submit(_get_piece, real, dst, s, e, done, k)
+                        for k, (s, e) in enumerate(pieces)]:
+                fut.result()
+    finally:
+        stop.set()
+    if dst.stat().st_size != size or not _md5_ok(real, dst):
+        raise RuntimeError("downloaded file is damaged (checksum differs)")
+    print(f"  downloaded {size >> 20} MB in {time.time() - t0:.0f}s "
+          f"({real.rsplit('/', 1)[-1]})", flush=True)
+
+
 def download(url: str, dst: Path) -> None:
-    # Geofabrik is a free service and sometimes busy (503, stalls): keep
+    # Geofabrik is a free service and sometimes busy (503, refused): keep
     # trying for about 40 minutes before giving up.
     for attempt in range(8):
         try:
@@ -1016,13 +1112,6 @@ def save_regions_copy() -> None:
     REGIONS_COPY.write_text(json.dumps(slim, ensure_ascii=False),
                             encoding="utf-8")
     print(f"[regions] {len(slim['features'])} saved", flush=True)
-
-
-def _fetch(url: str, dst: Path) -> None:
-    req = urllib.request.Request(
-        url, headers={"User-Agent": "waywaker-places-builder"})
-    with urllib.request.urlopen(req, timeout=120) as r, open(dst, "wb") as f:
-        shutil.copyfileobj(r, f, 1 << 20)
 
 
 # Biggest Geofabrik downloads, largest first (roughly). Builds are split
