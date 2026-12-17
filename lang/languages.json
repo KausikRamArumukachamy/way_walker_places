@@ -90,6 +90,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "ch",
+      "name": "Chamoru",
+      "english": "Chamorro",
+      "rtl": false,
+      "bytes": 27595,
+      "built": "2026-12-17"
+    },
+    {
       "code": "cs",
       "name": "Čeština",
       "english": "Czech",
@@ -210,12 +218,28 @@
       "built": "2026-12-16"
     },
     {
+      "code": "gil",
+      "name": "Taetae ni Kiribati",
+      "english": "Gilbertese",
+      "rtl": false,
+      "bytes": 27392,
+      "built": "2026-12-17"
+    },
+    {
       "code": "gn",
       "name": "Avañe'ẽ",
       "english": "Guarani",
       "rtl": false,
       "bytes": 27154,
       "built": "2026-12-16"
+    },
+    {
+      "code": "gsw",
+      "name": "Schwiizertüütsch",
+      "english": "Swiss German",
+      "rtl": false,
+      "bytes": 26816,
+      "built": "2026-12-17"
     },
     {
       "code": "gu",
@@ -248,6 +272,14 @@
       "rtl": false,
       "bytes": 46755,
       "built": "2026-12-16"
+    },
+    {
+      "code": "ho",
+      "name": "Hiri Motu",
+      "english": "Hiri Motu",
+      "rtl": false,
+      "bytes": 27037,
+      "built": "2026-12-17"
     },
     {
       "code": "hr",
@@ -330,6 +362,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "kl",
+      "name": "Kalaallisut",
+      "english": "Greenlandic",
+      "rtl": false,
+      "bytes": 30240,
+      "built": "2026-12-17"
+    },
+    {
       "code": "km",
       "name": "ខ្មែរ",
       "english": "Khmer",
@@ -400,6 +440,14 @@
       "rtl": false,
       "bytes": 27976,
       "built": "2026-12-16"
+    },
+    {
+      "code": "mh",
+      "name": "Kajin M̧ajeļ",
+      "english": "Marshallese",
+      "rtl": false,
+      "bytes": 27987,
+      "built": "2026-12-17"
     },
     {
       "code": "mi",
@@ -480,6 +528,14 @@
       "rtl": false,
       "bytes": 48350,
       "built": "2026-12-16"
+    },
+    {
+      "code": "niu",
+      "name": "Vagahau Niuē",
+      "english": "Niuean",
+      "rtl": false,
+      "bytes": 27827,
+      "built": "2026-12-17"
     },
     {
       "code": "nl",
@@ -592,6 +648,14 @@
       "rtl": false,
       "bytes": 28345,
       "built": "2026-12-16"
+    },
+    {
+      "code": "sg",
+      "name": "Sängö",
+      "english": "Sango",
+      "rtl": false,
+      "bytes": 29098,
+      "built": "2026-12-17"
     },
     {
       "code": "si",
@@ -746,6 +810,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "tkl",
+      "name": "Gagana Tokelau",
+      "english": "Tokelauan",
+      "rtl": false,
+      "bytes": 27368,
+      "built": "2026-12-17"
+    },
+    {
       "code": "tn",
       "name": "Setswana",
       "english": "Tswana",
@@ -776,6 +848,22 @@
       "rtl": false,
       "bytes": 27175,
       "built": "2026-12-16"
+    },
+    {
+      "code": "tvl",
+      "name": "Te Ggana Tuuvalu",
+      "english": "Tuvaluan",
+      "rtl": false,
+      "bytes": 27109,
+      "built": "2026-12-17"
+    },
+    {
+      "code": "ty",
+      "name": "Reo Tahiti",
+      "english": "Tahitian",
+      "rtl": false,
+      "bytes": 32223,
+      "built": "2026-12-17"
     },
     {
       "code": "uk",
@@ -824,6 +912,14 @@
       "rtl": false,
       "bytes": 32528,
       "built": "2026-12-16"
+    },
+    {
+      "code": "zgh",
+      "name": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+      "english": "Standard Moroccan Tamazight",
+      "rtl": false,
+      "bytes": 44362,
+      "built": "2026-12-17"
     },
     {
       "code": "zh-TW",
