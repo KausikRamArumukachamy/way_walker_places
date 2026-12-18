@@ -514,6 +514,14 @@
       "built": "2026-12-16"
     },
     {
+      "code": "na",
+      "name": "Dorerin Naoero",
+      "english": "Nauruan",
+      "rtl": false,
+      "bytes": 954,
+      "built": "2026-12-18"
+    },
+    {
       "code": "nb",
       "name": "Norsk bokmål",
       "english": "Norwegian",
@@ -584,6 +592,14 @@
       "rtl": false,
       "bytes": 26483,
       "built": "2026-12-16"
+    },
+    {
+      "code": "pau",
+      "name": "Tekoi er a Belau",
+      "english": "Palauan",
+      "rtl": false,
+      "bytes": 2550,
+      "built": "2026-12-18"
     },
     {
       "code": "pl",
