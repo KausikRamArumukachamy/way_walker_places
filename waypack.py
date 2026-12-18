@@ -494,6 +494,46 @@ def _nearest(src: np.ndarray, targets: np.ndarray, max_m: float):
     return i, d * EARTH_M
 
 
+CAPITALS_FILE = Path(__file__).with_name("capitals.json")
+
+
+def capital_flags(items: list[Item], pts: np.ndarray) -> np.ndarray:
+    """Which city/town rows are national or territory capitals.
+
+    capitals.json lists them (Natural Earth, public domain): a capital is
+    the city or town within 15 km whose name shares a word with one of the
+    capital's names ("Andorra" -> "Andorra la Vella"), else the nearest
+    city or town within 3 km.
+    """
+    flags = np.zeros(len(items), dtype=bool)
+    if not CAPITALS_FILE.exists():
+        return flags
+    caps = json.loads(CAPITALS_FILE.read_text(encoding="utf-8"))
+    idx = np.array([k for k, it in enumerate(items) if it.kind in CITY_KINDS])
+    if len(idx) == 0:
+        return flags
+    tree = cKDTree(pts[idx])
+    for c in caps:
+        q = _xyz(np.array([c["lat"]]), np.array([c["lon"]]))[0]
+        near = tree.query_ball_point(q, 15000 / EARTH_M)
+        if not near:
+            continue
+        words = {t for n in c["names"] for t in tokens(n)}
+        dist = {j: float(np.linalg.norm(pts[idx[j]] - q)) * EARTH_M
+                for j in near}
+        named = [j for j in near
+                 if words & (set(tokens(items[idx[j]].name))
+                             | set(tokens(items[idx[j]].name_en)))]
+        if named:
+            best = min(named, key=lambda j: (items[idx[j]].kind, dist[j]))
+        else:
+            best = min(near, key=lambda j: dist[j])
+            if dist[best] > 3000:
+                continue
+        flags[idx[best]] = True
+    return flags
+
+
 def write_db(path: Path, items: list[Item], meta: dict[str, str],
              cc_of: list[str | None] | None = None,
              searchable: list[bool] | None = None) -> None:
@@ -538,18 +578,27 @@ def write_db(path: Path, items: list[Item], meta: dict[str, str],
                     c_d[k] = float(np.linalg.norm(
                         pts[k] - pts[city_idx[best]])) * EARTH_M
 
+    # Capitals stand on their own, like cities: "Vaduz · Liechtenstein",
+    # not "Vaduz · St. Gallen".
+    capital = capital_flags(items, pts)
+
+    def same_country(a: int, b: int) -> bool:
+        return not cc_of or cc_of[a] is None or cc_of[a] == cc_of[b]
+
     near = [None] * n
     city = [None] * n
     for k in range(n):
         kind = items[k].kind
-        if kind in (CITY,):
+        if kind in (CITY,) or capital[k]:
             continue
         if kind not in LOCALITY_KINDS and near_i[k] >= 0:
             near[k] = int(loc_idx[near_i[k]]) + 1
         if kind == TOWN:
-            if tc_i[k] >= 0:
+            # The label reads "Town · <label>, <town's country>", so it must
+            # be in the same country.
+            if tc_i[k] >= 0 and same_country(k, int(city_idx[tc_i[k]])):
                 city[k] = int(city_idx[tc_i[k]]) + 1
-            elif tt_i[k] >= 0:
+            elif tt_i[k] >= 0 and same_country(k, int(tt_i[k])):
                 city[k] = int(tt_i[k]) + 1
             continue
         # Prefer the city ("Chennai"), unless a town is much closer (big
