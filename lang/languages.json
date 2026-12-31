@@ -6,512 +6,512 @@
       "name": "አማርኛ",
       "english": "Amharic",
       "rtl": false,
-      "bytes": 36035,
-      "built": "2026-12-16"
+      "bytes": 36668,
+      "built": "2026-12-31"
     },
     {
       "code": "ar",
       "name": "العربية",
       "english": "Arabic",
       "rtl": true,
-      "bytes": 34615,
-      "built": "2026-12-16"
+      "bytes": 35167,
+      "built": "2026-12-31"
     },
     {
       "code": "as",
       "name": "অসমীয়া",
       "english": "Assamese",
       "rtl": false,
-      "bytes": 44752,
-      "built": "2026-12-16"
+      "bytes": 45637,
+      "built": "2026-12-31"
     },
     {
       "code": "ay",
       "name": "Aymar aru",
       "english": "Aymara",
       "rtl": false,
-      "bytes": 27490,
-      "built": "2026-12-16"
+      "bytes": 27970,
+      "built": "2026-12-31"
     },
     {
       "code": "az",
       "name": "Azərbaycanca",
       "english": "Azerbaijani",
       "rtl": false,
-      "bytes": 28052,
-      "built": "2026-12-16"
+      "bytes": 28545,
+      "built": "2026-12-31"
     },
     {
       "code": "be",
       "name": "Беларуская",
       "english": "Belarusian",
       "rtl": false,
-      "bytes": 41879,
-      "built": "2026-12-16"
+      "bytes": 42538,
+      "built": "2026-12-31"
     },
     {
       "code": "bg",
       "name": "Български",
       "english": "Bulgarian",
       "rtl": false,
-      "bytes": 40970,
-      "built": "2026-12-16"
+      "bytes": 41640,
+      "built": "2026-12-31"
     },
     {
       "code": "bi",
       "name": "Bislama",
       "english": "Bislama",
       "rtl": false,
-      "bytes": 26443,
-      "built": "2026-12-16"
+      "bytes": 26918,
+      "built": "2026-12-31"
     },
     {
       "code": "bn",
       "name": "বাংলা",
       "english": "Bengali",
       "rtl": false,
-      "bytes": 46440,
-      "built": "2026-12-16"
+      "bytes": 47289,
+      "built": "2026-12-31"
     },
     {
       "code": "bs",
       "name": "Bosanski",
       "english": "Bosnian",
       "rtl": false,
-      "bytes": 27201,
-      "built": "2026-12-16"
+      "bytes": 27645,
+      "built": "2026-12-31"
     },
     {
       "code": "ca",
       "name": "Català",
       "english": "Catalan",
       "rtl": false,
-      "bytes": 27768,
-      "built": "2026-12-16"
+      "bytes": 28244,
+      "built": "2026-12-31"
     },
     {
       "code": "ch",
       "name": "Chamoru",
       "english": "Chamorro",
       "rtl": false,
-      "bytes": 27595,
-      "built": "2026-12-17"
+      "bytes": 28066,
+      "built": "2026-12-31"
     },
     {
       "code": "cs",
       "name": "Čeština",
       "english": "Czech",
       "rtl": false,
-      "bytes": 27380,
-      "built": "2026-12-16"
+      "bytes": 27817,
+      "built": "2026-12-31"
     },
     {
       "code": "da",
       "name": "Dansk",
       "english": "Danish",
       "rtl": false,
-      "bytes": 25919,
-      "built": "2026-12-16"
+      "bytes": 26365,
+      "built": "2026-12-31"
     },
     {
       "code": "de",
       "name": "Deutsch",
       "english": "German",
       "rtl": false,
-      "bytes": 27822,
-      "built": "2026-12-16"
+      "bytes": 28282,
+      "built": "2026-12-31"
     },
     {
       "code": "dv",
       "name": "ދިވެހި",
       "english": "Dhivehi",
       "rtl": true,
-      "bytes": 41474,
-      "built": "2026-12-16"
+      "bytes": 42316,
+      "built": "2026-12-31"
     },
     {
       "code": "dz",
       "name": "རྫོང་ཁ",
       "english": "Dzongkha",
       "rtl": false,
-      "bytes": 53166,
-      "built": "2026-12-16"
+      "bytes": 54234,
+      "built": "2026-12-31"
     },
     {
       "code": "el",
       "name": "Ελληνικά",
       "english": "Greek",
       "rtl": false,
-      "bytes": 43176,
-      "built": "2026-12-16"
+      "bytes": 43931,
+      "built": "2026-12-31"
     },
     {
       "code": "es",
       "name": "Español",
       "english": "Spanish",
       "rtl": false,
-      "bytes": 27129,
-      "built": "2026-12-16"
+      "bytes": 27598,
+      "built": "2026-12-31"
     },
     {
       "code": "et",
       "name": "Eesti",
       "english": "Estonian",
       "rtl": false,
-      "bytes": 25941,
-      "built": "2026-12-16"
+      "bytes": 26367,
+      "built": "2026-12-31"
     },
     {
       "code": "fa",
       "name": "فارسی",
       "english": "Persian",
       "rtl": true,
-      "bytes": 36824,
-      "built": "2026-12-16"
+      "bytes": 37469,
+      "built": "2026-12-31"
     },
     {
       "code": "fi",
       "name": "Suomi",
       "english": "Finnish",
       "rtl": false,
-      "bytes": 27362,
-      "built": "2026-12-16"
+      "bytes": 27826,
+      "built": "2026-12-31"
     },
     {
       "code": "fil",
       "name": "Filipino",
       "english": "Filipino",
       "rtl": false,
-      "bytes": 28088,
-      "built": "2026-12-16"
+      "bytes": 28567,
+      "built": "2026-12-31"
     },
     {
       "code": "fj",
       "name": "Vosa Vakaviti",
       "english": "Fijian",
       "rtl": false,
-      "bytes": 29159,
-      "built": "2026-12-16"
+      "bytes": 29676,
+      "built": "2026-12-31"
     },
     {
       "code": "fo",
       "name": "Føroyskt",
       "english": "Faroese",
       "rtl": false,
-      "bytes": 27598,
-      "built": "2026-12-16"
+      "bytes": 28060,
+      "built": "2026-12-31"
     },
     {
       "code": "fr",
       "name": "Français",
       "english": "French",
       "rtl": false,
-      "bytes": 28841,
-      "built": "2026-12-16"
+      "bytes": 29357,
+      "built": "2026-12-31"
     },
     {
       "code": "ga",
       "name": "Gaeilge",
       "english": "Irish",
       "rtl": false,
-      "bytes": 29397,
-      "built": "2026-12-16"
+      "bytes": 29890,
+      "built": "2026-12-31"
     },
     {
       "code": "gil",
       "name": "Taetae ni Kiribati",
       "english": "Gilbertese",
       "rtl": false,
-      "bytes": 27392,
-      "built": "2026-12-17"
+      "bytes": 27876,
+      "built": "2026-12-31"
     },
     {
       "code": "gn",
       "name": "Avañe'ẽ",
       "english": "Guarani",
       "rtl": false,
-      "bytes": 27154,
-      "built": "2026-12-16"
+      "bytes": 27611,
+      "built": "2026-12-31"
     },
     {
       "code": "gsw",
       "name": "Schwiizertüütsch",
       "english": "Swiss German",
       "rtl": false,
-      "bytes": 26816,
-      "built": "2026-12-17"
+      "bytes": 27258,
+      "built": "2026-12-31"
     },
     {
       "code": "gu",
       "name": "ગુજરાતી",
       "english": "Gujarati",
       "rtl": false,
-      "bytes": 45639,
-      "built": "2026-12-16"
+      "bytes": 46445,
+      "built": "2026-12-31"
     },
     {
       "code": "ha",
       "name": "Hausa",
       "english": "Hausa",
       "rtl": false,
-      "bytes": 26663,
-      "built": "2026-12-16"
+      "bytes": 27116,
+      "built": "2026-12-31"
     },
     {
       "code": "he",
       "name": "עברית",
       "english": "Hebrew",
       "rtl": true,
-      "bytes": 33682,
-      "built": "2026-12-16"
+      "bytes": 34227,
+      "built": "2026-12-31"
     },
     {
       "code": "hi",
       "name": "हिन्दी",
       "english": "Hindi",
       "rtl": false,
-      "bytes": 46755,
-      "built": "2026-12-16"
+      "bytes": 47635,
+      "built": "2026-12-31"
     },
     {
       "code": "ho",
       "name": "Hiri Motu",
       "english": "Hiri Motu",
       "rtl": false,
-      "bytes": 27037,
-      "built": "2026-12-17"
+      "bytes": 27519,
+      "built": "2026-12-31"
     },
     {
       "code": "hr",
       "name": "Hrvatski",
       "english": "Croatian",
       "rtl": false,
-      "bytes": 27260,
-      "built": "2026-12-16"
+      "bytes": 27702,
+      "built": "2026-12-31"
     },
     {
       "code": "ht",
       "name": "Kreyòl ayisyen",
       "english": "Haitian Creole",
       "rtl": false,
-      "bytes": 24983,
-      "built": "2026-12-16"
+      "bytes": 25439,
+      "built": "2026-12-31"
     },
     {
       "code": "hu",
       "name": "Magyar",
       "english": "Hungarian",
       "rtl": false,
-      "bytes": 28495,
-      "built": "2026-12-16"
+      "bytes": 28955,
+      "built": "2026-12-31"
     },
     {
       "code": "hy",
       "name": "Հայերեն",
       "english": "Armenian",
       "rtl": false,
-      "bytes": 40560,
-      "built": "2026-12-16"
+      "bytes": 41215,
+      "built": "2026-12-31"
     },
     {
       "code": "id",
       "name": "Bahasa Indonesia",
       "english": "Indonesian",
       "rtl": false,
-      "bytes": 25746,
-      "built": "2026-12-16"
+      "bytes": 26230,
+      "built": "2026-12-31"
     },
     {
       "code": "is",
       "name": "Íslenska",
       "english": "Icelandic",
       "rtl": false,
-      "bytes": 27014,
-      "built": "2026-12-16"
+      "bytes": 27489,
+      "built": "2026-12-31"
     },
     {
       "code": "it",
       "name": "Italiano",
       "english": "Italian",
       "rtl": false,
-      "bytes": 27147,
-      "built": "2026-12-16"
+      "bytes": 27608,
+      "built": "2026-12-31"
     },
     {
       "code": "ja",
       "name": "日本語",
       "english": "Japanese",
       "rtl": false,
-      "bytes": 31000,
-      "built": "2026-12-16"
+      "bytes": 31539,
+      "built": "2026-12-31"
     },
     {
       "code": "ka",
       "name": "ქართული",
       "english": "Georgian",
       "rtl": false,
-      "bytes": 52882,
-      "built": "2026-12-16"
+      "bytes": 53732,
+      "built": "2026-12-31"
     },
     {
       "code": "kk",
       "name": "Қазақ тілі",
       "english": "Kazakh",
       "rtl": false,
-      "bytes": 39413,
-      "built": "2026-12-16"
+      "bytes": 40096,
+      "built": "2026-12-31"
     },
     {
       "code": "kl",
       "name": "Kalaallisut",
       "english": "Greenlandic",
       "rtl": false,
-      "bytes": 30240,
-      "built": "2026-12-17"
+      "bytes": 30755,
+      "built": "2026-12-31"
     },
     {
       "code": "km",
       "name": "ខ្មែរ",
       "english": "Khmer",
       "rtl": false,
-      "bytes": 48565,
-      "built": "2026-12-16"
+      "bytes": 49428,
+      "built": "2026-12-31"
     },
     {
       "code": "kn",
       "name": "ಕನ್ನಡ",
       "english": "Kannada",
       "rtl": false,
-      "bytes": 52116,
-      "built": "2026-12-16"
+      "bytes": 53029,
+      "built": "2026-12-31"
     },
     {
       "code": "ko",
       "name": "한국어",
       "english": "Korean",
       "rtl": false,
-      "bytes": 28233,
-      "built": "2026-12-16"
+      "bytes": 28755,
+      "built": "2026-12-31"
     },
     {
       "code": "ky",
       "name": "Кыргызча",
       "english": "Kyrgyz",
       "rtl": false,
-      "bytes": 40023,
-      "built": "2026-12-16"
+      "bytes": 40687,
+      "built": "2026-12-31"
     },
     {
       "code": "lb",
       "name": "Lëtzebuergesch",
       "english": "Luxembourgish",
       "rtl": false,
-      "bytes": 28296,
-      "built": "2026-12-16"
+      "bytes": 28768,
+      "built": "2026-12-31"
     },
     {
       "code": "lo",
       "name": "ລາວ",
       "english": "Lao",
       "rtl": false,
-      "bytes": 45592,
-      "built": "2026-12-16"
+      "bytes": 46388,
+      "built": "2026-12-31"
     },
     {
       "code": "lt",
       "name": "Lietuvių",
       "english": "Lithuanian",
       "rtl": false,
-      "bytes": 28382,
-      "built": "2026-12-16"
+      "bytes": 28852,
+      "built": "2026-12-31"
     },
     {
       "code": "lv",
       "name": "Latviešu",
       "english": "Latvian",
       "rtl": false,
-      "bytes": 28479,
-      "built": "2026-12-16"
+      "bytes": 28928,
+      "built": "2026-12-31"
     },
     {
       "code": "mg",
       "name": "Malagasy",
       "english": "Malagasy",
       "rtl": false,
-      "bytes": 27976,
-      "built": "2026-12-16"
+      "bytes": 28520,
+      "built": "2026-12-31"
     },
     {
       "code": "mh",
       "name": "Kajin M̧ajeļ",
       "english": "Marshallese",
       "rtl": false,
-      "bytes": 27987,
-      "built": "2026-12-17"
+      "bytes": 28492,
+      "built": "2026-12-31"
     },
     {
       "code": "mi",
       "name": "Te Reo Māori",
       "english": "Māori",
       "rtl": false,
-      "bytes": 28970,
-      "built": "2026-12-16"
+      "bytes": 29495,
+      "built": "2026-12-31"
     },
     {
       "code": "mk",
       "name": "Македонски",
       "english": "Macedonian",
       "rtl": false,
-      "bytes": 40941,
-      "built": "2026-12-16"
+      "bytes": 41623,
+      "built": "2026-12-31"
     },
     {
       "code": "ml",
       "name": "മലയാളം",
       "english": "Malayalam",
       "rtl": false,
-      "bytes": 55253,
-      "built": "2026-12-16"
+      "bytes": 56224,
+      "built": "2026-12-31"
     },
     {
       "code": "mn",
       "name": "Монгол",
       "english": "Mongolian",
       "rtl": false,
-      "bytes": 37891,
-      "built": "2026-12-16"
+      "bytes": 38561,
+      "built": "2026-12-31"
     },
     {
       "code": "mr",
       "name": "मराठी",
       "english": "Marathi",
       "rtl": false,
-      "bytes": 47153,
-      "built": "2026-12-16"
+      "bytes": 47959,
+      "built": "2026-12-31"
     },
     {
       "code": "ms",
       "name": "Bahasa Melayu",
       "english": "Malay",
       "rtl": false,
-      "bytes": 26666,
-      "built": "2026-12-16"
+      "bytes": 27133,
+      "built": "2026-12-31"
     },
     {
       "code": "mt",
       "name": "Malti",
       "english": "Maltese",
       "rtl": false,
-      "bytes": 26877,
-      "built": "2026-12-16"
+      "bytes": 27343,
+      "built": "2026-12-31"
     },
     {
       "code": "my",
       "name": "မြန်မာ",
       "english": "Burmese",
       "rtl": false,
-      "bytes": 54867,
-      "built": "2026-12-16"
+      "bytes": 55871,
+      "built": "2026-12-31"
     },
     {
       "code": "na",
@@ -526,72 +526,72 @@
       "name": "Norsk bokmål",
       "english": "Norwegian",
       "rtl": false,
-      "bytes": 25753,
-      "built": "2026-12-16"
+      "bytes": 26198,
+      "built": "2026-12-31"
     },
     {
       "code": "ne",
       "name": "नेपाली",
       "english": "Nepali",
       "rtl": false,
-      "bytes": 48350,
-      "built": "2026-12-16"
+      "bytes": 49248,
+      "built": "2026-12-31"
     },
     {
       "code": "niu",
       "name": "Vagahau Niuē",
       "english": "Niuean",
       "rtl": false,
-      "bytes": 27827,
-      "built": "2026-12-17"
+      "bytes": 28298,
+      "built": "2026-12-31"
     },
     {
       "code": "nl",
       "name": "Nederlands",
       "english": "Dutch",
       "rtl": false,
-      "bytes": 26350,
-      "built": "2026-12-16"
+      "bytes": 26814,
+      "built": "2026-12-31"
     },
     {
       "code": "nn",
       "name": "Norsk nynorsk",
       "english": "Norwegian Nynorsk",
       "rtl": false,
-      "bytes": 26026,
-      "built": "2026-12-16"
+      "bytes": 26485,
+      "built": "2026-12-31"
     },
     {
       "code": "ny",
       "name": "Chichewa",
       "english": "Nyanja (Chichewa)",
       "rtl": false,
-      "bytes": 27781,
-      "built": "2026-12-16"
+      "bytes": 28271,
+      "built": "2026-12-31"
     },
     {
       "code": "or",
       "name": "ଓଡ଼ିଆ",
       "english": "Odia",
       "rtl": false,
-      "bytes": 47304,
-      "built": "2026-12-16"
+      "bytes": 48183,
+      "built": "2026-12-31"
     },
     {
       "code": "pa",
       "name": "ਪੰਜਾਬੀ",
       "english": "Punjabi",
       "rtl": false,
-      "bytes": 47064,
-      "built": "2026-12-16"
+      "bytes": 47926,
+      "built": "2026-12-31"
     },
     {
       "code": "pap",
       "name": "Papiamentu",
       "english": "Papiamento",
       "rtl": false,
-      "bytes": 26483,
-      "built": "2026-12-16"
+      "bytes": 26943,
+      "built": "2026-12-31"
     },
     {
       "code": "pau",
@@ -606,352 +606,352 @@
       "name": "Polski",
       "english": "Polish",
       "rtl": false,
-      "bytes": 27520,
-      "built": "2026-12-16"
+      "bytes": 27974,
+      "built": "2026-12-31"
     },
     {
       "code": "ps",
       "name": "پښتو",
       "english": "Pashto",
       "rtl": true,
-      "bytes": 34375,
-      "built": "2026-12-16"
+      "bytes": 34972,
+      "built": "2026-12-31"
     },
     {
       "code": "pt",
       "name": "Português",
       "english": "Portuguese",
       "rtl": false,
-      "bytes": 26557,
-      "built": "2026-12-16"
+      "bytes": 27013,
+      "built": "2026-12-31"
     },
     {
       "code": "qu",
       "name": "Runasimi",
       "english": "Quechua",
       "rtl": false,
-      "bytes": 28552,
-      "built": "2026-12-16"
+      "bytes": 29033,
+      "built": "2026-12-31"
     },
     {
       "code": "rn",
       "name": "Ikirundi",
       "english": "Kirundi",
       "rtl": false,
-      "bytes": 28279,
-      "built": "2026-12-16"
+      "bytes": 28721,
+      "built": "2026-12-31"
     },
     {
       "code": "ro",
       "name": "Română",
       "english": "Romanian",
       "rtl": false,
-      "bytes": 28106,
-      "built": "2026-12-16"
+      "bytes": 28589,
+      "built": "2026-12-31"
     },
     {
       "code": "ru",
       "name": "Русский",
       "english": "Russian",
       "rtl": false,
-      "bytes": 40742,
-      "built": "2026-12-16"
+      "bytes": 41379,
+      "built": "2026-12-31"
     },
     {
       "code": "rw",
       "name": "Ikinyarwanda",
       "english": "Kinyarwanda",
       "rtl": false,
-      "bytes": 28345,
-      "built": "2026-12-16"
+      "bytes": 28795,
+      "built": "2026-12-31"
     },
     {
       "code": "sg",
       "name": "Sängö",
       "english": "Sango",
       "rtl": false,
-      "bytes": 29098,
-      "built": "2026-12-17"
+      "bytes": 29612,
+      "built": "2026-12-31"
     },
     {
       "code": "si",
       "name": "සිංහල",
       "english": "Sinhala",
       "rtl": false,
-      "bytes": 47787,
-      "built": "2026-12-16"
+      "bytes": 48633,
+      "built": "2026-12-31"
     },
     {
       "code": "sk",
       "name": "Slovenčina",
       "english": "Slovak",
       "rtl": false,
-      "bytes": 27558,
-      "built": "2026-12-16"
+      "bytes": 27996,
+      "built": "2026-12-31"
     },
     {
       "code": "sl",
       "name": "Slovenščina",
       "english": "Slovenian",
       "rtl": false,
-      "bytes": 27462,
-      "built": "2026-12-16"
+      "bytes": 27880,
+      "built": "2026-12-31"
     },
     {
       "code": "sm",
       "name": "Gagana Sāmoa",
       "english": "Samoan",
       "rtl": false,
-      "bytes": 28281,
-      "built": "2026-12-16"
+      "bytes": 28792,
+      "built": "2026-12-31"
     },
     {
       "code": "sn",
       "name": "chiShona",
       "english": "Shona",
       "rtl": false,
-      "bytes": 27086,
-      "built": "2026-12-16"
+      "bytes": 27551,
+      "built": "2026-12-31"
     },
     {
       "code": "so",
       "name": "Soomaali",
       "english": "Somali",
       "rtl": false,
-      "bytes": 28902,
-      "built": "2026-12-16"
+      "bytes": 29398,
+      "built": "2026-12-31"
     },
     {
       "code": "sq",
       "name": "Shqip",
       "english": "Albanian",
       "rtl": false,
-      "bytes": 27156,
-      "built": "2026-12-16"
+      "bytes": 27637,
+      "built": "2026-12-31"
     },
     {
       "code": "sr",
       "name": "Српски",
       "english": "Serbian",
       "rtl": false,
-      "bytes": 39308,
-      "built": "2026-12-16"
+      "bytes": 39959,
+      "built": "2026-12-31"
     },
     {
       "code": "ss",
       "name": "siSwati",
       "english": "Swati",
       "rtl": false,
-      "bytes": 28085,
-      "built": "2026-12-16"
+      "bytes": 28580,
+      "built": "2026-12-31"
     },
     {
       "code": "st",
       "name": "Sesotho",
       "english": "Southern Sotho",
       "rtl": false,
-      "bytes": 27741,
-      "built": "2026-12-16"
+      "bytes": 28231,
+      "built": "2026-12-31"
     },
     {
       "code": "sv",
       "name": "Svenska",
       "english": "Swedish",
       "rtl": false,
-      "bytes": 26178,
-      "built": "2026-12-16"
+      "bytes": 26649,
+      "built": "2026-12-31"
     },
     {
       "code": "sw",
       "name": "Kiswahili",
       "english": "Swahili",
       "rtl": false,
-      "bytes": 25687,
-      "built": "2026-12-16"
+      "bytes": 26142,
+      "built": "2026-12-31"
     },
     {
       "code": "ta",
       "name": "தமிழ்",
       "english": "Tamil",
       "rtl": false,
-      "bytes": 57839,
-      "built": "2026-12-16"
+      "bytes": 58899,
+      "built": "2026-12-31"
     },
     {
       "code": "te",
       "name": "తెలుగు",
       "english": "Telugu",
       "rtl": false,
-      "bytes": 50712,
-      "built": "2026-12-16"
+      "bytes": 51683,
+      "built": "2026-12-31"
     },
     {
       "code": "tet",
       "name": "Tetun",
       "english": "Tetum",
       "rtl": false,
-      "bytes": 26531,
-      "built": "2026-12-16"
+      "bytes": 27010,
+      "built": "2026-12-31"
     },
     {
       "code": "tg",
       "name": "Тоҷикӣ",
       "english": "Tajik",
       "rtl": false,
-      "bytes": 42037,
-      "built": "2026-12-16"
+      "bytes": 42711,
+      "built": "2026-12-31"
     },
     {
       "code": "th",
       "name": "ไทย",
       "english": "Thai",
       "rtl": false,
-      "bytes": 47062,
-      "built": "2026-12-16"
+      "bytes": 47964,
+      "built": "2026-12-31"
     },
     {
       "code": "ti",
       "name": "ትግርኛ",
       "english": "Tigrinya",
       "rtl": false,
-      "bytes": 37566,
-      "built": "2026-12-16"
+      "bytes": 38234,
+      "built": "2026-12-31"
     },
     {
       "code": "tk",
       "name": "Türkmençe",
       "english": "Turkmen",
       "rtl": false,
-      "bytes": 28830,
-      "built": "2026-12-16"
+      "bytes": 29301,
+      "built": "2026-12-31"
     },
     {
       "code": "tkl",
       "name": "Gagana Tokelau",
       "english": "Tokelauan",
       "rtl": false,
-      "bytes": 27368,
-      "built": "2026-12-17"
+      "bytes": 27834,
+      "built": "2026-12-31"
     },
     {
       "code": "tn",
       "name": "Setswana",
       "english": "Tswana",
       "rtl": false,
-      "bytes": 28081,
-      "built": "2026-12-16"
+      "bytes": 28570,
+      "built": "2026-12-31"
     },
     {
       "code": "to",
       "name": "Lea Faka-Tonga",
       "english": "Tongan",
       "rtl": false,
-      "bytes": 30453,
-      "built": "2026-12-16"
+      "bytes": 31032,
+      "built": "2026-12-31"
     },
     {
       "code": "tpi",
       "name": "Tok Pisin",
       "english": "Tok Pisin",
       "rtl": false,
-      "bytes": 26362,
-      "built": "2026-12-16"
+      "bytes": 26813,
+      "built": "2026-12-31"
     },
     {
       "code": "tr",
       "name": "Türkçe",
       "english": "Turkish",
       "rtl": false,
-      "bytes": 27175,
-      "built": "2026-12-16"
+      "bytes": 27623,
+      "built": "2026-12-31"
     },
     {
       "code": "tvl",
       "name": "Te Ggana Tuuvalu",
       "english": "Tuvaluan",
       "rtl": false,
-      "bytes": 27109,
-      "built": "2026-12-17"
+      "bytes": 27577,
+      "built": "2026-12-31"
     },
     {
       "code": "ty",
       "name": "Reo Tahiti",
       "english": "Tahitian",
       "rtl": false,
-      "bytes": 32223,
-      "built": "2026-12-17"
+      "bytes": 32794,
+      "built": "2026-12-31"
     },
     {
       "code": "uk",
       "name": "Українська",
       "english": "Ukrainian",
       "rtl": false,
-      "bytes": 40748,
-      "built": "2026-12-16"
+      "bytes": 41405,
+      "built": "2026-12-31"
     },
     {
       "code": "ur",
       "name": "اردو",
       "english": "Urdu",
       "rtl": true,
-      "bytes": 35897,
-      "built": "2026-12-16"
+      "bytes": 36548,
+      "built": "2026-12-31"
     },
     {
       "code": "uz",
       "name": "Oʻzbekcha",
       "english": "Uzbek",
       "rtl": false,
-      "bytes": 27321,
-      "built": "2026-12-16"
+      "bytes": 27782,
+      "built": "2026-12-31"
     },
     {
       "code": "vi",
       "name": "Tiếng Việt",
       "english": "Vietnamese",
       "rtl": false,
-      "bytes": 30261,
-      "built": "2026-12-16"
+      "bytes": 30808,
+      "built": "2026-12-31"
     },
     {
       "code": "wo",
       "name": "Wolof",
       "english": "Wolof",
       "rtl": false,
-      "bytes": 27005,
-      "built": "2026-12-16"
+      "bytes": 27467,
+      "built": "2026-12-31"
     },
     {
       "code": "yo",
       "name": "Èdè Yorùbá",
       "english": "Yoruba",
       "rtl": false,
-      "bytes": 32528,
-      "built": "2026-12-16"
+      "bytes": 33117,
+      "built": "2026-12-31"
     },
     {
       "code": "zgh",
       "name": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
       "english": "Standard Moroccan Tamazight",
       "rtl": false,
-      "bytes": 44362,
-      "built": "2026-12-17"
+      "bytes": 45087,
+      "built": "2026-12-31"
     },
     {
       "code": "zh-TW",
       "name": "繁體中文",
       "english": "Chinese (Traditional)",
       "rtl": false,
-      "bytes": 24832,
-      "built": "2026-12-16"
+      "bytes": 25275,
+      "built": "2026-12-31"
     },
     {
       "code": "zh",
       "name": "简体中文",
       "english": "Chinese (Simplified)",
       "rtl": false,
-      "bytes": 24409,
-      "built": "2026-12-16"
+      "bytes": 24855,
+      "built": "2026-12-31"
     }
   ]
 }
